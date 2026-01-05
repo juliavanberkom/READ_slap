@@ -21,7 +21,7 @@ class InstanceLoader:
         self.storage_locations = None
 
     @staticmethod
-    def read_data(path=r"C:\Users\zm0714\Documents\Projekte\beware\data\instances\test"):
+    def read_data(path=r"C:\Users\julia.vanberkom\OneDrive - DSV\Documents\Thesis\SLAP_thesis\data\instances\test"):
         file = open(path, "r")
         content = file.read()
         return content

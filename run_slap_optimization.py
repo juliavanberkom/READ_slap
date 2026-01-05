@@ -5,7 +5,7 @@ from typing import List
 import numpy as np
 import plotly.graph_objects as go
 import plotly.express as px
-from data.slap_instance import SLAPInstance
+#from data.slap_instance import SLAPInstance
 from data.instance_loader import InstanceLoader
 
 from render import create_layout_array, create_viz_arrays, render_warehouse
