@@ -11,7 +11,7 @@ class Layout:
     For routing the layout is converted to a graph.
     Takes a number of rows and columns and spreads storage racks with walkalble aisles in between
     Racks can either be standard or double deep
-    Alternatively a custo, grid can be specified
+    Alternatively a custom grid can be specified
     Input
     n_rows: Number of rows 
     n_columns: Number of columns
@@ -113,3 +113,6 @@ class Layout:
     
     def get_storage_loc(self, loc):
         return self.nodes_list[loc]
+    
+
+print(Layout)
